@@ -1,0 +1,44 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background-color: rgb(237, 177, 104);
+  text-align: center;
+}
+
+li {
+  display: inline-block;
+}
+li a {
+  display: inline-block;
+  margin: 10px;
+  padding: 15px 20px;
+  text-decoration: none;
+  color: black;
+}
+a:hover {
+  cursor: pointer;
+  background-color: black;
+  color: rgb(237, 177, 104);
+}
+.section{
+  background-color: lightgray;
+  margin: 2px 5px;
+
+  border-radius: 10px;
+  padding: 5px;
+}
+.section h2 {
+  margin: 0 5px;
+  background-color: black;
+  color: rgb(237, 177, 104);
+  padding: 5px;
+  border-radius: 10px;
+}
